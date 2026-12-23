@@ -1,0 +1,6 @@
+name = "malikremgcregionbot"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# Configure your Discord Application Public Key as a Worker secret:
+#   npx wrangler secret put DISCORD_PUBLIC_KEY
